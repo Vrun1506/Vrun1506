@@ -26,8 +26,8 @@
 - Tech Lead at Imperial Entrepreneurs
 - SWE @ Oblex.ai (part time)
 - Career aspiration: **AI Engineer/Pushing the frontier in ML**
-- Currently learning **RL systems, LLM inference, and ML systems in production.
-- Dissertation: Mechanistic Interpretability for Argumentative Reasoning in LLMs
+- Currently learning **RL systems, LLM inference, and ML systems in production**
+- Dissertation: **Mechanistic Interpretability for Argumentative Reasoning in LLMs**
 - Always learning, shipping, and breaking things to understand how they work
 - Reach me at **varun.nayak2025@gmail.com**
 
