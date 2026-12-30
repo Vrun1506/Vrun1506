@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&height=50&lines=Computer+Science+with+AI+%40+University+of+York;Aspiring+AI+Engineer;Building+Sigora;NVIDIA+Track+Winner+%40+Mistral+AI+Hackathon" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&height=50&lines=Computer+Science+with+AI+%40+University+of+York;Aspiring+AI+Engineer;Building+The+Foundry;NVIDIA+Track+Winner+%40+Mistral+AI+Hackathon" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,11 +20,14 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 Final year **Computer Science with Artificial Intelligence** student at the **University of York**
-- Career aspiration: **AI Engineer**
-- 🛠️ Currently building **IDE for collaboration and streaming prompts, logs and agent sessions across team**
+- Final year **Computer Science with Artificial Intelligence** student at the **University of York**
+- Tech Lead at Imperial Entrepreneurs
+- SWE @ Oblex.ai (part time)
+- Career aspiration: **AI Engineer/Pushing the frontier in ML**
+- Currently learning **RL systems, LLM inference, and ML systems in production.
+- Dissertation: Mechanistic Interpretability for Argumentative Reasoning in LLMs
 - Always learning, shipping, and breaking things to understand how they work
 - Reach me at **varun.nayak2025@gmail.com**
 
