@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&height=50&lines=Computer+Science+with+AI+%40+University+of+York;Aspiring+AI+Engineer;Building+The+Foundry;NVIDIA+Track+Winner+%40+Mistral+AI+Hackathon" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&height=50&lines=Computer+Science+with+AI+%40+University+of+York;Tech+Lead+@+Imperial+Entrepreneurs;Building+The+Foundry;NVIDIA+Track+Winner+%40+Mistral+AI+Hackathon" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,15 +25,16 @@
 - Final year **Computer Science with Artificial Intelligence** student at the **University of York**
 - Tech Lead at Imperial Entrepreneurs
 - SWE @ Oblex.ai (part time)
-- Career aspiration: **AI Engineer/Pushing the frontier in ML**
+- Career aspiration: **Pushing the frontier in ML**
 - Currently learning **RL systems, LLM inference, and ML systems in production**
+- Interests: AI Safety, RL, ML research
 - Dissertation: **Mechanistic Interpretability for Argumentative Reasoning in LLMs**
-- Always learning, shipping, and breaking things to understand how they work
+- Highly motivated and interested to work on the frontier technologies and to continuously learn and improve as an engineer.
 - Reach me at **varun.nayak2025@gmail.com**
 
 ---
 
-## 🏆 Highlights
+## 🏆 Hackathon Highlights
 
 > 🥇 **NVIDIA Track Winner** — Mistral AI Worldwide Hackathon
 > Built an **On-Device AI Knowledge Synthesizer** with a local PII redaction engine (PyTorch + NVIDIA GLiNER) that scrubs sensitive data on-device before any cloud LLM call, then runs an autonomous knowledge-graph pipeline that clusters and structures raw conversational AI data into queryable educational assets — closing the "vibecoding" retention gap so developers actually learn from rapidly generated AI output.
@@ -43,10 +44,11 @@
 >
 > 🥇🥇 **Innovation Prize ("Thinking Without Limits", Frasers Group) & Most Inclusive Hack Award** — HackSheffield 9
 > Built **ASLBuddy**, a "Duolingo for American Sign Language" — gamified, accessible ASL learning that picked up two awards in one weekend.
+> Designed a YOLO model to classify live signing along with MediaPipe for post estimation and landmark detection and achieved 88% classification accuracy via a carefully curated mixture of third party datasets and custom datasets in a variety of lighting in under 24 hours. 
 
 ---
 
-## 💼 Stuff I've Shipped
+## Stuff I've Shipped
 
 | Project | Description | Link |
 | :------ | :---------- | :--- |
@@ -56,7 +58,7 @@
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -65,8 +67,6 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
 **AI / Machine Learning**
